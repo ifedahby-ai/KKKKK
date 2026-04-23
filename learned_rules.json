@@ -1,0 +1,10 @@
+{
+    "Province : Oujda-Angad": {
+        "action": "word",
+        "text": "Prefecture : Oujda-Angad"
+    },
+    "Province de": {
+        "action": "word",
+        "text": "Prefecture de"
+    }
+}
